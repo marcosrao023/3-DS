@@ -1,0 +1,13 @@
+body{
+font-family:Arial, Helvetica, sans-serif
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    background-color: rgb(92, 150, 243); 
+    border-radius: 15px;  
+    padding: 10px;
+}
+    
